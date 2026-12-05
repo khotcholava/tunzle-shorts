@@ -129,3 +129,108 @@ batch_date,slot,post_date,time,theme,format,melody,level
 2026-11-30,3,2026-11-30,21:00,Christmas Countdown,normal,good_king,Hard
 2026-11-30,4,2026-12-01,00:00,Christmas Countdown,normal,first_noel,Hard
 2026-11-30,5,2026-12-01,03:00,Christmas Countdown,normal,angels_high,Hard
+2026-12-11,1,2026-12-11,16:00,Kids Songs,normal,frere_jacques,Easy
+2026-12-11,2,2026-12-11,18:00,Kids Songs,normal,twinkle,Easy
+2026-12-11,3,2026-12-11,21:00,Christmas Countdown,normal,jingle_bells,Easy
+2026-12-11,4,2026-12-12,00:00,Christmas Countdown,normal,silent_night,Easy
+2026-12-11,5,2026-12-12,03:00,Christmas Countdown,three_notes,we_wish,Hard
+2026-12-12,1,2026-12-12,16:00,Party & Celebration,normal,cucaracha,Easy
+2026-12-12,2,2026-12-12,18:00,Party & Celebration,normal,saints,Easy
+2026-12-12,3,2026-12-12,21:00,Christmas Countdown,normal,deck_halls,Easy
+2026-12-12,4,2026-12-13,00:00,Christmas Countdown,normal,o_tannenbaum,Medium
+2026-12-12,5,2026-12-13,03:00,Christmas Countdown,three_notes,joy_world,Hard
+2026-12-13,1,2026-12-13,16:00,HARD MODE Sunday,three_notes,valkyries,Hard
+2026-12-13,2,2026-12-13,18:00,HARD MODE Sunday,backwards,fur_elise,Hard
+2026-12-13,3,2026-12-13,21:00,Christmas Countdown,normal,hark_herald,Medium
+2026-12-13,4,2026-12-14,00:00,Christmas Countdown,normal,carol_bells,Medium
+2026-12-13,5,2026-12-14,03:00,Christmas Countdown,normal,god_rest,Hard
+2026-12-14,1,2026-12-14,16:00,Classical Hits,normal,ode_to_joy,Easy
+2026-12-14,2,2026-12-14,18:00,Classical Hits,normal,beethoven5,Easy
+2026-12-14,3,2026-12-14,21:00,Christmas Countdown,normal,o_come_faithful,Medium
+2026-12-14,4,2026-12-15,00:00,Christmas Countdown,normal,good_king,Hard
+2026-12-14,5,2026-12-15,03:00,Christmas Countdown,normal,first_noel,Hard
+2026-12-15,1,2026-12-15,16:00,Folk Songs Around the World,normal,amazing_grace,Easy
+2026-12-15,2,2026-12-15,18:00,Folk Songs Around the World,normal,drunken_sailor,Easy
+2026-12-15,3,2026-12-15,21:00,Christmas Countdown,normal,angels_high,Hard
+2026-12-15,4,2026-12-16,00:00,Christmas Countdown,normal,jingle_bells,Easy
+2026-12-15,5,2026-12-16,03:00,Christmas Countdown,three_notes,silent_night,Hard
+2026-12-16,1,2026-12-16,16:00,Movie & Cartoon Classics,normal,william_tell,Easy
+2026-12-16,2,2026-12-16,18:00,Movie & Cartoon Classics,normal,can_can,Easy
+2026-12-16,3,2026-12-16,21:00,Christmas Countdown,normal,we_wish,Easy
+2026-12-16,4,2026-12-17,00:00,Christmas Countdown,normal,deck_halls,Easy
+2026-12-16,5,2026-12-17,03:00,Christmas Countdown,three_notes,o_tannenbaum,Hard
+2026-12-17,1,2026-12-17,16:00,Opera & Ballet,normal,swan_lake,Easy
+2026-12-17,2,2026-12-17,18:00,Opera & Ballet,normal,sugar_plum,Easy
+2026-12-17,3,2026-12-17,21:00,Christmas Countdown,normal,joy_world,Medium
+2026-12-17,4,2026-12-18,00:00,Christmas Countdown,normal,hark_herald,Medium
+2026-12-17,5,2026-12-18,03:00,Christmas Countdown,three_notes,carol_bells,Hard
+2026-12-18,1,2026-12-18,16:00,Kids Songs,normal,happy_birthday,Easy
+2026-12-18,2,2026-12-18,18:00,Kids Songs,normal,old_macdonald,Easy
+2026-12-18,3,2026-12-18,21:00,Christmas Countdown,normal,god_rest,Hard
+2026-12-18,4,2026-12-19,00:00,Christmas Countdown,normal,o_come_faithful,Medium
+2026-12-18,5,2026-12-19,03:00,Christmas Countdown,normal,good_king,Hard
+2026-12-19,1,2026-12-19,16:00,Party & Celebration,normal,nokia,Easy
+2026-12-19,2,2026-12-19,18:00,Party & Celebration,normal,tetris,Easy
+2026-12-19,3,2026-12-19,21:00,Christmas Countdown,normal,first_noel,Hard
+2026-12-19,4,2026-12-20,00:00,Christmas Countdown,normal,angels_high,Hard
+2026-12-19,5,2026-12-20,03:00,Christmas Countdown,three_notes,jingle_bells,Hard
+2026-12-20,1,2026-12-20,16:00,HARD MODE Sunday,three_notes,oh_susanna,Hard
+2026-12-20,2,2026-12-20,18:00,HARD MODE Sunday,backwards,zarathustra,Hard
+2026-12-20,3,2026-12-20,21:00,Christmas Countdown,normal,silent_night,Easy
+2026-12-20,4,2026-12-21,00:00,Christmas Countdown,normal,we_wish,Easy
+2026-12-20,5,2026-12-21,03:00,Christmas Countdown,three_notes,deck_halls,Hard
+2026-12-21,1,2026-12-21,16:00,Classical Hits,normal,ode_to_joy,Easy
+2026-12-21,2,2026-12-21,18:00,Classical Hits,normal,nachtmusik,Easy
+2026-12-21,3,2026-12-21,21:00,Christmas Countdown,normal,o_tannenbaum,Medium
+2026-12-21,4,2026-12-22,00:00,Christmas Countdown,normal,joy_world,Medium
+2026-12-21,5,2026-12-22,03:00,Christmas Countdown,three_notes,hark_herald,Hard
+2026-12-22,1,2026-12-22,16:00,Folk Songs Around the World,normal,cucaracha,Easy
+2026-12-22,2,2026-12-22,18:00,Folk Songs Around the World,normal,saints,Easy
+2026-12-22,3,2026-12-22,21:00,Christmas Countdown,normal,carol_bells,Medium
+2026-12-22,4,2026-12-23,00:00,Christmas Countdown,normal,god_rest,Hard
+2026-12-22,5,2026-12-23,03:00,Christmas Countdown,three_notes,o_come_faithful,Hard
+2026-12-23,1,2026-12-23,16:00,Movie & Cartoon Classics,normal,funeral_march,Easy
+2026-12-23,2,2026-12-23,18:00,Movie & Cartoon Classics,normal,mountain_king,Easy
+2026-12-23,3,2026-12-23,21:00,Christmas Countdown,normal,good_king,Hard
+2026-12-23,4,2026-12-24,00:00,Christmas Countdown,normal,first_noel,Hard
+2026-12-23,5,2026-12-24,03:00,Christmas Countdown,normal,angels_high,Hard
+2026-12-24,1,2026-12-24,16:00,Christmas Countdown,normal,jingle_bells,Easy
+2026-12-24,2,2026-12-24,18:00,Christmas Countdown,normal,silent_night,Easy
+2026-12-24,3,2026-12-24,21:00,Christmas Countdown,normal,we_wish,Easy
+2026-12-24,4,2026-12-25,00:00,Christmas Countdown,normal,deck_halls,Easy
+2026-12-24,5,2026-12-25,03:00,Christmas Countdown,three_notes,o_tannenbaum,Hard
+2026-12-25,1,2026-12-25,16:00,Christmas Day,normal,joy_world,Medium
+2026-12-25,2,2026-12-25,18:00,Christmas Day,normal,hark_herald,Medium
+2026-12-25,3,2026-12-25,21:00,Christmas Day,normal,carol_bells,Medium
+2026-12-25,4,2026-12-26,00:00,Christmas Day,normal,god_rest,Hard
+2026-12-25,5,2026-12-26,03:00,Christmas Day,three_notes,o_come_faithful,Hard
+2026-12-26,1,2026-12-26,16:00,Party & Celebration,normal,row_boat,Easy
+2026-12-26,2,2026-12-26,18:00,Party & Celebration,normal,london_bridge,Easy
+2026-12-26,3,2026-12-26,21:00,Party & Celebration,normal,itsy_bitsy,Medium
+2026-12-26,4,2026-12-27,00:00,Party & Celebration,normal,yankee_doodle,Medium
+2026-12-26,5,2026-12-27,03:00,Party & Celebration,three_notes,mary_lamb,Hard
+2026-12-27,1,2026-12-27,16:00,HARD MODE Sunday,three_notes,valkyries,Hard
+2026-12-27,2,2026-12-27,18:00,HARD MODE Sunday,backwards,pop_weasel,Hard
+2026-12-27,3,2026-12-27,21:00,HARD MODE Sunday,double_speed,if_happy,Hard
+2026-12-27,4,2026-12-28,00:00,HARD MODE Sunday,three_notes,ball_game,Hard
+2026-12-27,5,2026-12-28,03:00,HARD MODE Sunday,backwards,hallelujah,Hard
+2026-12-28,1,2026-12-28,16:00,Classical Hits,normal,turkish_march,Easy
+2026-12-28,2,2026-12-28,18:00,Classical Hits,normal,canon,Easy
+2026-12-28,3,2026-12-28,21:00,Classical Hits,normal,blue_danube,Medium
+2026-12-28,4,2026-12-29,00:00,Classical Hits,normal,fur_elise,Medium
+2026-12-28,5,2026-12-29,03:00,Classical Hits,three_notes,brahms_lullaby,Hard
+2026-12-29,1,2026-12-29,16:00,Folk Songs Around the World,normal,amazing_grace,Easy
+2026-12-29,2,2026-12-29,18:00,Folk Songs Around the World,normal,drunken_sailor,Easy
+2026-12-29,3,2026-12-29,21:00,Folk Songs Around the World,normal,greensleeves,Medium
+2026-12-29,4,2026-12-30,00:00,Folk Songs Around the World,normal,scarborough,Medium
+2026-12-29,5,2026-12-30,03:00,Folk Songs Around the World,three_notes,nokia,Hard
+2026-12-30,1,2026-12-30,16:00,Movie & Cartoon Classics,normal,entertainer,Easy
+2026-12-30,2,2026-12-30,18:00,Movie & Cartoon Classics,normal,william_tell,Easy
+2026-12-30,3,2026-12-30,21:00,Movie & Cartoon Classics,normal,zarathustra,Medium
+2026-12-30,4,2026-12-31,00:00,Movie & Cartoon Classics,normal,funeral_march,Medium
+2026-12-30,5,2026-12-31,03:00,Movie & Cartoon Classics,normal,mountain_king,Hard
+2026-12-31,1,2026-12-31,16:00,Opera & Ballet,normal,habanera,Easy
+2026-12-31,2,2026-12-31,18:00,Opera & Ballet,normal,toreador,Easy
+2026-12-31,3,2026-12-31,21:00,New Year's Eve,normal,auld_lang_syne,Medium
+2026-12-31,4,2027-01-01,00:00,Opera & Ballet,normal,swan_lake,Medium
+2026-12-31,5,2027-01-01,03:00,Opera & Ballet,three_notes,sugar_plum,Hard
