@@ -1,0 +1,97 @@
+{
+ "batch_date": "2026-12-11",
+ "made_for_kids": false,
+ "category": "ENTERTAINMENT",
+ "posts": [
+  {
+   "post_datetime": "2026-12-11T16:00:00",
+   "timezone": "Asia/Tbilisi",
+   "video_url": "https://raw.githubusercontent.com/khotcholava/tunzle-shorts/main/videos/2026-12-11/2026-12-11_1_frere_jacques_normal.mp4",
+   "title": "Too Easy? Prove It 😎 #shorts",
+   "description": "Can you name it before the reveal? Comment your answer!\n\nNew Tunzle music quiz every day — follow @tunzlequiz for the next round 🎵🧩\n\n#shorts #guessthesong #guessthemelody #musicquiz #quiz #tunzle",
+   "tags": [
+    "guess the song",
+    "guess the melody",
+    "music quiz",
+    "frère jacques",
+    "quiz",
+    "tunzle"
+   ],
+   "level": "Easy",
+   "format": "normal",
+   "answer": "FRÈRE JACQUES"
+  },
+  {
+   "post_datetime": "2026-12-11T18:00:00",
+   "timezone": "Asia/Tbilisi",
+   "video_url": "https://raw.githubusercontent.com/khotcholava/tunzle-shorts/main/videos/2026-12-11/2026-12-11_2_twinkle_normal.mp4",
+   "title": "Name It Before the Reveal ⏳ #shorts",
+   "description": "Can you name it before the reveal? Comment your answer!\n\nNew Tunzle music quiz every day — follow @tunzlequiz for the next round 🎵🧩\n\n#shorts #guessthesong #guessthemelody #musicquiz #quiz #tunzle",
+   "tags": [
+    "guess the song",
+    "guess the melody",
+    "music quiz",
+    "twinkle twinkle little star",
+    "quiz",
+    "tunzle"
+   ],
+   "level": "Easy",
+   "format": "normal",
+   "answer": "TWINKLE TWINKLE LITTLE STAR"
+  },
+  {
+   "post_datetime": "2026-12-11T21:00:00",
+   "timezone": "Asia/Tbilisi",
+   "video_url": "https://raw.githubusercontent.com/khotcholava/tunzle-shorts/main/videos/2026-12-11/2026-12-11_3_jingle_bells_normal.mp4",
+   "title": "Christmas Melody Quiz 🎅 #shorts",
+   "description": "Can you name it before the reveal? Comment your answer!\n\nNew Tunzle music quiz every day — follow @tunzlequiz for the next round 🎵🧩\n\n#shorts #guessthesong #guessthemelody #musicquiz #quiz #tunzle",
+   "tags": [
+    "guess the song",
+    "guess the melody",
+    "music quiz",
+    "jingle bells",
+    "quiz",
+    "tunzle"
+   ],
+   "level": "Easy",
+   "format": "normal",
+   "answer": "JINGLE BELLS"
+  },
+  {
+   "post_datetime": "2026-12-12T00:00:00",
+   "timezone": "Asia/Tbilisi",
+   "video_url": "https://raw.githubusercontent.com/khotcholava/tunzle-shorts/main/videos/2026-12-11/2026-12-11_4_silent_night_normal.mp4",
+   "title": "Name This Christmas Classic 🎄 #shorts",
+   "description": "Can you name it before the reveal? Comment your answer!\n\nNew Tunzle music quiz every day — follow @tunzlequiz for the next round 🎵🧩\n\n#shorts #guessthesong #guessthemelody #musicquiz #quiz #tunzle",
+   "tags": [
+    "guess the song",
+    "guess the melody",
+    "music quiz",
+    "silent night",
+    "quiz",
+    "tunzle"
+   ],
+   "level": "Easy",
+   "format": "normal",
+   "answer": "SILENT NIGHT"
+  },
+  {
+   "post_datetime": "2026-12-12T03:00:00",
+   "timezone": "Asia/Tbilisi",
+   "video_url": "https://raw.githubusercontent.com/khotcholava/tunzle-shorts/main/videos/2026-12-11/2026-12-11_5_we_wish_three_notes.mp4",
+   "title": "Guess the Christmas Song 🎄 #shorts",
+   "description": "HARD level 🔴 Comment your guess before the reveal!\n\nNew Tunzle music quiz every day — follow @tunzlequiz for the next round 🎵🧩\n\n#shorts #guessthesong #guessthemelody #musicquiz #quiz #tunzle",
+   "tags": [
+    "guess the song",
+    "guess the melody",
+    "music quiz",
+    "we wish you a merry christmas",
+    "quiz",
+    "tunzle"
+   ],
+   "level": "Hard",
+   "format": "three_notes",
+   "answer": "WE WISH YOU A MERRY CHRISTMAS"
+  }
+ ]
+}
