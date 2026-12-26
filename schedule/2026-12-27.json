@@ -1,0 +1,97 @@
+{
+ "batch_date": "2026-12-27",
+ "made_for_kids": false,
+ "category": "ENTERTAINMENT",
+ "posts": [
+  {
+   "post_datetime": "2026-12-27T16:00:00",
+   "timezone": "Asia/Tbilisi",
+   "video_url": "https://raw.githubusercontent.com/khotcholava/tunzle-shorts/main/videos/2026-12-27/2026-12-27_1_valkyries_three_notes.mp4",
+   "title": "3 Notes. One Famous Song. Go! 🔴 #shorts",
+   "description": "HARD level 🔴 Comment your guess before the reveal!\n\nNew Tunzle music quiz every day — follow @tunzlequiz for the next round 🎵🧩\n\n#shorts #guessthesong #guessthemelody #musicquiz #quiz #tunzle",
+   "tags": [
+    "guess the song",
+    "guess the melody",
+    "music quiz",
+    "ride of the valkyries",
+    "quiz",
+    "tunzle"
+   ],
+   "level": "Hard",
+   "format": "three_notes",
+   "answer": "RIDE OF THE VALKYRIES"
+  },
+  {
+   "post_datetime": "2026-12-27T18:00:00",
+   "timezone": "Asia/Tbilisi",
+   "video_url": "https://raw.githubusercontent.com/khotcholava/tunzle-shorts/main/videos/2026-12-27/2026-12-27_2_pop_weasel_backwards.mp4",
+   "title": "Guess the Song Played BACKWARDS 🔄 #shorts",
+   "description": "HARD level 🔴 Comment your guess before the reveal!\n\nNew Tunzle music quiz every day — follow @tunzlequiz for the next round 🎵🧩\n\n#shorts #guessthesong #guessthemelody #musicquiz #quiz #tunzle",
+   "tags": [
+    "guess the song",
+    "guess the melody",
+    "music quiz",
+    "pop goes the weasel",
+    "quiz",
+    "tunzle"
+   ],
+   "level": "Hard",
+   "format": "backwards",
+   "answer": "POP GOES THE WEASEL"
+  },
+  {
+   "post_datetime": "2026-12-27T21:00:00",
+   "timezone": "Asia/Tbilisi",
+   "video_url": "https://raw.githubusercontent.com/khotcholava/tunzle-shorts/main/videos/2026-12-27/2026-12-27_3_if_happy_double_speed.mp4",
+   "title": "Guess the Song at DOUBLE SPEED ⚡ #shorts",
+   "description": "HARD level 🔴 Comment your guess before the reveal!\n\nNew Tunzle music quiz every day — follow @tunzlequiz for the next round 🎵🧩\n\n#shorts #guessthesong #guessthemelody #musicquiz #quiz #tunzle",
+   "tags": [
+    "guess the song",
+    "guess the melody",
+    "music quiz",
+    "if you're happy and you know it",
+    "quiz",
+    "tunzle"
+   ],
+   "level": "Hard",
+   "format": "double_speed",
+   "answer": "IF YOU'RE HAPPY AND YOU KNOW IT"
+  },
+  {
+   "post_datetime": "2026-12-28T00:00:00",
+   "timezone": "Asia/Tbilisi",
+   "video_url": "https://raw.githubusercontent.com/khotcholava/tunzle-shorts/main/videos/2026-12-27/2026-12-27_4_ball_game_three_notes.mp4",
+   "title": "HARD: Guess It From 3 Notes 🔴 #shorts",
+   "description": "HARD level 🔴 Comment your guess before the reveal!\n\nNew Tunzle music quiz every day — follow @tunzlequiz for the next round 🎵🧩\n\n#shorts #guessthesong #guessthemelody #musicquiz #quiz #tunzle",
+   "tags": [
+    "guess the song",
+    "guess the melody",
+    "music quiz",
+    "take me out to the ball game",
+    "quiz",
+    "tunzle"
+   ],
+   "level": "Hard",
+   "format": "three_notes",
+   "answer": "TAKE ME OUT TO THE BALL GAME"
+  },
+  {
+   "post_datetime": "2026-12-28T03:00:00",
+   "timezone": "Asia/Tbilisi",
+   "video_url": "https://raw.githubusercontent.com/khotcholava/tunzle-shorts/main/videos/2026-12-27/2026-12-27_5_hallelujah_backwards.mp4",
+   "title": "Guess the Song Played BACKWARDS 🔄 #shorts",
+   "description": "HARD level 🔴 Comment your guess before the reveal!\n\nNew Tunzle music quiz every day — follow @tunzlequiz for the next round 🎵🧩\n\n#shorts #guessthesong #guessthemelody #musicquiz #quiz #tunzle",
+   "tags": [
+    "guess the song",
+    "guess the melody",
+    "music quiz",
+    "hallelujah chorus",
+    "quiz",
+    "tunzle"
+   ],
+   "level": "Hard",
+   "format": "backwards",
+   "answer": "HALLELUJAH CHORUS"
+  }
+ ]
+}
