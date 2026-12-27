@@ -1,0 +1,97 @@
+{
+ "batch_date": "2026-12-28",
+ "made_for_kids": false,
+ "category": "ENTERTAINMENT",
+ "posts": [
+  {
+   "post_datetime": "2026-12-28T16:00:00",
+   "timezone": "Asia/Tbilisi",
+   "video_url": "https://raw.githubusercontent.com/khotcholava/tunzle-shorts/main/videos/2026-12-28/2026-12-28_1_turkish_march_normal.mp4",
+   "title": "Name This Tune in 8 Seconds ⏱️ #shorts",
+   "description": "Can you name it before the reveal? Comment your answer!\n\nNew Tunzle music quiz every day — follow @tunzlequiz for the next round 🎵🧩\n\n#shorts #guessthesong #guessthemelody #musicquiz #quiz #tunzle",
+   "tags": [
+    "guess the song",
+    "guess the melody",
+    "music quiz",
+    "turkish march",
+    "quiz",
+    "tunzle"
+   ],
+   "level": "Easy",
+   "format": "normal",
+   "answer": "TURKISH MARCH"
+  },
+  {
+   "post_datetime": "2026-12-28T18:00:00",
+   "timezone": "Asia/Tbilisi",
+   "video_url": "https://raw.githubusercontent.com/khotcholava/tunzle-shorts/main/videos/2026-12-28/2026-12-28_2_canon_normal.mp4",
+   "title": "You've Heard This 1000 Times 👀 #shorts",
+   "description": "Can you name it before the reveal? Comment your answer!\n\nNew Tunzle music quiz every day — follow @tunzlequiz for the next round 🎵🧩\n\n#shorts #guessthesong #guessthemelody #musicquiz #quiz #tunzle",
+   "tags": [
+    "guess the song",
+    "guess the melody",
+    "music quiz",
+    "canon in d",
+    "quiz",
+    "tunzle"
+   ],
+   "level": "Easy",
+   "format": "normal",
+   "answer": "CANON IN D"
+  },
+  {
+   "post_datetime": "2026-12-28T21:00:00",
+   "timezone": "Asia/Tbilisi",
+   "video_url": "https://raw.githubusercontent.com/khotcholava/tunzle-shorts/main/videos/2026-12-28/2026-12-28_3_blue_danube_normal.mp4",
+   "title": "This One Fools Most People 🤔 #shorts",
+   "description": "Can you name it? Comment before the reveal!\n\nNew Tunzle music quiz every day — follow @tunzlequiz for the next round 🎵🧩\n\n#shorts #guessthesong #guessthemelody #musicquiz #quiz #tunzle",
+   "tags": [
+    "guess the song",
+    "guess the melody",
+    "music quiz",
+    "the blue danube",
+    "quiz",
+    "tunzle"
+   ],
+   "level": "Medium",
+   "format": "normal",
+   "answer": "THE BLUE DANUBE"
+  },
+  {
+   "post_datetime": "2026-12-29T00:00:00",
+   "timezone": "Asia/Tbilisi",
+   "video_url": "https://raw.githubusercontent.com/khotcholava/tunzle-shorts/main/videos/2026-12-28/2026-12-28_4_fur_elise_normal.mp4",
+   "title": "Half of You Will Miss This 🎼 #shorts",
+   "description": "Can you name it? Comment before the reveal!\n\nNew Tunzle music quiz every day — follow @tunzlequiz for the next round 🎵🧩\n\n#shorts #guessthesong #guessthemelody #musicquiz #quiz #tunzle",
+   "tags": [
+    "guess the song",
+    "guess the melody",
+    "music quiz",
+    "für elise",
+    "quiz",
+    "tunzle"
+   ],
+   "level": "Medium",
+   "format": "normal",
+   "answer": "FÜR ELISE"
+  },
+  {
+   "post_datetime": "2026-12-29T03:00:00",
+   "timezone": "Asia/Tbilisi",
+   "video_url": "https://raw.githubusercontent.com/khotcholava/tunzle-shorts/main/videos/2026-12-28/2026-12-28_5_brahms_lullaby_three_notes.mp4",
+   "title": "Only 3 Notes — Can You Get It? 🔴 #shorts",
+   "description": "HARD level 🔴 Comment your guess before the reveal!\n\nNew Tunzle music quiz every day — follow @tunzlequiz for the next round 🎵🧩\n\n#shorts #guessthesong #guessthemelody #musicquiz #quiz #tunzle",
+   "tags": [
+    "guess the song",
+    "guess the melody",
+    "music quiz",
+    "brahms' lullaby",
+    "quiz",
+    "tunzle"
+   ],
+   "level": "Hard",
+   "format": "three_notes",
+   "answer": "BRAHMS' LULLABY"
+  }
+ ]
+}
